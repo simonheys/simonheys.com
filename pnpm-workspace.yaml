@@ -7,11 +7,27 @@ minimumReleaseAge: 10080
 minimumReleaseAgeExclude:
   - framer-motion@12.40.0
   - motion-dom@12.40.0
+  # December security release. These exact versions age out on 2026-12-22.
+  - next@16.5.2
+  - '@next/env@16.5.2'
+  - '@next/swc-darwin-arm64@16.5.2'
+  - '@next/swc-darwin-x64@16.5.2'
+  - '@next/swc-linux-arm64-gnu@16.5.2'
+  - '@next/swc-linux-arm64-musl@16.5.2'
+  - '@next/swc-linux-x64-gnu@16.5.2'
+  - '@next/swc-linux-x64-musl@16.5.2'
+  - '@next/swc-win32-arm64-msvc@16.5.2'
+  - '@next/swc-win32-x64-msvc@16.5.2'
 
 overrides:
   '@types/react': 19.2.15
   'lodash-es@<4.17.24': 4.18.1
   'shell-quote@<1.8.5': 1.12.0
+  'css-what@6': 8.1.0
+  # test-exclude 6 uses glob's legacy callback API.
+  'test-exclude@6': 7.0.2
+  'glob@>=10 <14.0.6': 14.0.9
+  'minimatch@>=9 <11.0.8': 11.0.12
 
 allowBuilds:
   esbuild: false
